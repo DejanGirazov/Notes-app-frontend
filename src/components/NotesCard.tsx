@@ -25,7 +25,7 @@ export default function NoteCard({ note, onPress }: NoteCardProps) {
   return (
     <Pressable
       onPress={onPress}
-      className="bg-surfaceSecondary rounded-2xl p-5 active:opacity-80"
+      className="bg-surface border border-border  rounded-2xl p-5 active:opacity-80"
     >
       <View className="flex-row items-start justify-between">
         <Text
